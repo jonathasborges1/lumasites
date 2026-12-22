@@ -23,7 +23,7 @@ const nextConfig = {
     "*": [".git/**", "public/**", "scripts/**"],
   },
   images: {
-    qualities: [75, 90],
+    qualities: [75, 78, 90],
     unoptimized: process.env.NODE_ENV === "development",
     remotePatterns: [
       {
