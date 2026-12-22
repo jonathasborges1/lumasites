@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Montserrat } from "next/font/google";
+import { Cormorant_Garamond, Montserrat } from "@/lib/font-fallback";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],

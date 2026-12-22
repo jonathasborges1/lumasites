@@ -1,4 +1,4 @@
-import { Bodoni_Moda, Outfit } from "next/font/google";
+import { Bodoni_Moda, Outfit } from "@/lib/font-fallback";
 import type { Metadata } from "next";
 
 const bodoniModa = Bodoni_Moda({

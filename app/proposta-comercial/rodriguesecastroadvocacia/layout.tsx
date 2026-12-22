@@ -1,4 +1,4 @@
-import { Cormorant_Garamond, Montserrat } from "next/font/google";
+import { Cormorant_Garamond, Montserrat } from "@/lib/font-fallback";
 import type { Metadata } from "next";
 
 // Substitutos temporários até o recebimento dos arquivos licenciados

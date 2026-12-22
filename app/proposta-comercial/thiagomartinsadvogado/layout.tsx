@@ -1,4 +1,4 @@
-import { Fraunces, Inter } from "next/font/google";
+import { Fraunces, Inter } from "@/lib/font-fallback";
 import type { Metadata } from "next";
 
 const heading = Fraunces({

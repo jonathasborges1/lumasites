@@ -1,4 +1,4 @@
-import { Cormorant_Garamond, Raleway } from "next/font/google";
+import { Cormorant_Garamond, Raleway } from "@/lib/font-fallback";
 import type { Metadata } from "next";
 
 const cormorant = Cormorant_Garamond({

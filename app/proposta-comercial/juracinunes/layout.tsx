@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Montserrat, Playfair_Display } from "next/font/google";
+import { Montserrat, Playfair_Display } from "@/lib/font-fallback";
 
 const montserrat = Montserrat({
   subsets: ["latin"],

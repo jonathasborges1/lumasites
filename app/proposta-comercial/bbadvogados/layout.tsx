@@ -1,4 +1,4 @@
-import { Playfair_Display, Inter } from "next/font/google";
+import { Playfair_Display, Inter } from "@/lib/font-fallback";
 import type { Metadata } from "next";
 
 const heading = Playfair_Display({

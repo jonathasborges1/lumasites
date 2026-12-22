@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
-import { Cinzel, Inter } from "next/font/google";
+import { Cinzel, Inter } from "@/lib/font-fallback";
 import { site } from "@/content/site";
 import { SelectionProvider } from "@/components/SelectionContext";
 import { GlobalLoadingOverlay } from "@/components/GlobalLoadingOverlay";

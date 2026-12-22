@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Poppins, Cormorant_Garamond } from "next/font/google";
+import { Poppins, Cormorant_Garamond } from "@/lib/font-fallback";
 
 const poppins = Poppins({
   subsets: ["latin"],

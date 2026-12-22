@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Inter, Playfair_Display } from "@/lib/font-fallback";
 
 const inter = Inter({
   subsets: ["latin"],

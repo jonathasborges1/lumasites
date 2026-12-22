@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import { Fraunces, Inter } from "@/lib/font-fallback";
 
 const display = Fraunces({
   subsets: ["latin"],

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Barlow, Barlow_Condensed } from "next/font/google";
+import { Barlow, Barlow_Condensed } from "@/lib/font-fallback";
 
 const barlow = Barlow({
   subsets: ["latin"],

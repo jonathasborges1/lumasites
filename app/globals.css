@@ -158,3 +158,55 @@ button {
     }
   }
 }
+/* Build-safe replacements for the proposal font variables. */
+.font-fallback {
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-am-display: Georgia, "Times New Roman", serif;
+  --font-am-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-antonio-display: Georgia, "Times New Roman", serif;
+  --font-antonio-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bb-heading: Georgia, "Times New Roman", serif;
+  --bb-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-bb-display: Georgia, "Times New Roman", serif;
+  --font-bb-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-bristol-display: Georgia, "Times New Roman", serif;
+  --font-bristol-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-diego-display: Georgia, "Times New Roman", serif;
+  --font-diego-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --el-heading: Georgia, "Times New Roman", serif;
+  --el-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fc-heading: Georgia, "Times New Roman", serif;
+  --fc-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-fn-display: Georgia, "Times New Roman", serif;
+  --font-fn-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-almeida-display: Georgia, "Times New Roman", serif;
+  --font-almeida-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-gs-display: Georgia, "Times New Roman", serif;
+  --font-gs-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --gb-heading: Georgia, "Times New Roman", serif;
+  --gb-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --km-font-heading: Georgia, "Times New Roman", serif;
+  --km-font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --lo-heading: Georgia, "Times New Roman", serif;
+  --lo-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-lm-display: Georgia, "Times New Roman", serif;
+  --font-lm-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-martins-display: Georgia, "Times New Roman", serif;
+  --font-martins-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-pd-display: Georgia, "Times New Roman", serif;
+  --font-pd-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-juraci-display: Georgia, "Times New Roman", serif;
+  --font-juraci-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fad-font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-angela-display: Georgia, "Times New Roman", serif;
+  --font-angela-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --rc-heading: Georgia, "Times New Roman", serif;
+  --rc-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-tv-display: Georgia, "Times New Roman", serif;
+  --font-tv-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ts-heading: Georgia, "Times New Roman", serif;
+  --ts-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --tm-heading: Georgia, "Times New Roman", serif;
+  --tm-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}

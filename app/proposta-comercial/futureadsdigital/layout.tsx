@@ -1,4 +1,4 @@
-import { Poppins } from "next/font/google";
+import { Poppins } from "@/lib/font-fallback";
 import type { Metadata } from "next";
 
 const poppins = Poppins({
